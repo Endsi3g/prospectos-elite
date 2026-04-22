@@ -1,0 +1,398 @@
+[
+  {
+    "companyName": "Clinique Dentaire Gareau",
+    "websiteUrl": null,
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-254-8258",
+    "rating": 4.8,
+    "reviewsCount": 53
+  },
+  {
+    "companyName": "Centre Dentaire Champagne",
+    "websiteUrl": null,
+    "industry": "Dentiste",
+    "location": "LaSalle",
+    "phone": "+1 514-364-4658",
+    "rating": 4.8,
+    "reviewsCount": 25
+  },
+  {
+    "companyName": "Clinique Dentaire Dre Madlen Gardus | Dentiste à Cartierville, Montréal",
+    "websiteUrl": "https://www.cliniquedentairegardus.com/",
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-336-6454",
+    "rating": 4.7,
+    "reviewsCount": 75
+  },
+  {
+    "companyName": "Denturologiste Maxim Lamothe d.d.",
+    "websiteUrl": null,
+    "industry": "Dentiste",
+    "location": "LaSalle",
+    "phone": "+1 514-368-3368",
+    "rating": 5,
+    "reviewsCount": 14
+  },
+  {
+    "companyName": "Dr Satwant Dhanoa",
+    "websiteUrl": "https://www.medicard.com/provider-profile.php?id\\u003d16025",
+    "industry": "Dentiste",
+    "location": "LaSalle",
+    "phone": "+1 514-439-5554",
+    "rating": 4.2,
+    "reviewsCount": 34
+  },
+  {
+    "companyName": "Dewan S K Dr",
+    "websiteUrl": "https://canadian.dental/dentist-news/item/dewan-s-k-dr/",
+    "industry": "Dentiste",
+    "location": "LaSalle",
+    "phone": "+1 514-363-2654",
+    "rating": 5,
+    "reviewsCount": 1
+  },
+  {
+    "companyName": "Levesque Martin Dr",
+    "websiteUrl": "https://cervo.ulaval.ca/en/profile/martin-levesque/",
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-769-4030",
+    "rating": 5,
+    "reviewsCount": 21
+  },
+  {
+    "companyName": "Clinique Dentaire Dr Ayalnesh Retta",
+    "websiteUrl": null,
+    "industry": "Dentiste",
+    "location": "LaSalle",
+    "phone": "+1 514-365-4087",
+    "rating": 5,
+    "reviewsCount": 23
+  },
+  {
+    "companyName": "Centre Dentaire Centrale",
+    "websiteUrl": "https://dentisteimplantlasalle.com/",
+    "industry": "Dentiste",
+    "location": "LaSalle",
+    "phone": "+1 514-368-4762",
+    "rating": 4.7,
+    "reviewsCount": 38
+  },
+  {
+    "companyName": "Clinique Dentaire Dr. Pascale Bach",
+    "websiteUrl": null,
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-337-4254",
+    "rating": 4.8,
+    "reviewsCount": 27
+  },
+  {
+    "companyName": "Clinique Dentaire Dr Eric Cressaty",
+    "websiteUrl": null,
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-336-6339",
+    "rating": 4.8,
+    "reviewsCount": 35
+  },
+  {
+    "companyName": "Clinique Dentaire Dr Ibrahim Halaby",
+    "websiteUrl": null,
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-640-0660",
+    "rating": 5,
+    "reviewsCount": 12
+  },
+  {
+    "companyName": "Clinque Dentaire DV",
+    "websiteUrl": "https://medimap.ca/clinic/dental/qc/lasalle/clinique-dentaire-dv",
+    "industry": "Dentiste",
+    "location": "LaSalle",
+    "phone": "+1 514-439-5552",
+    "rating": 4.5,
+    "reviewsCount": 8
+  },
+  {
+    "companyName": "Dentiste Levesque",
+    "websiteUrl": "https://centreslapointe.com/site/montreal-rene-levesque/",
+    "industry": "Cabinet dentaire",
+    "location": "Montréal",
+    "phone": "",
+    "rating": 5,
+    "reviewsCount": 2
+  },
+  {
+    "companyName": "Clinique dentaire Dr Luu",
+    "websiteUrl": null,
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-721-8000",
+    "rating": 4.8,
+    "reviewsCount": 19
+  },
+  {
+    "companyName": "Dr. Carbery",
+    "websiteUrl": "https://carbery.ca/en/",
+    "industry": "Dentiste",
+    "location": "LaSalle",
+    "phone": "",
+    "rating": 5,
+    "reviewsCount": 1
+  },
+  {
+    "companyName": "Allie Louise Dr",
+    "websiteUrl": "https://ca.linkedin.com/in/louise-allie-93b5552b",
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-334-4270",
+    "rating": 4.4,
+    "reviewsCount": 7
+  },
+  {
+    "companyName": "Orthodontiste Henri-Bourassa",
+    "websiteUrl": "https://associationdesorthodontistes.com/en/clinique/george-kyritsis-orthodontiste/",
+    "industry": "Orthodontiste",
+    "location": "Montréal",
+    "phone": "+1 514-856-3335",
+    "rating": 4.4,
+    "reviewsCount": 9
+  },
+  {
+    "companyName": "Clinique Dentaire Huot & Allie",
+    "websiteUrl": "https://ca.linkedin.com/in/carmela-vacarro-375b6877",
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "",
+    "rating": 5,
+    "reviewsCount": 1
+  },
+  {
+    "companyName": "Dr. Daniel Forget Inc.",
+    "websiteUrl": "https://www.waze.com/live-map/directions/ca/qc/montreal/dr.-daniel-forget-inc.?to\\u003dplace.ChIJjfQO94UYyUwRaqwVwQHRTkI",
+    "industry": "Stomatologue",
+    "location": "Montréal",
+    "phone": "",
+    "rating": 4.1,
+    "reviewsCount": 7
+  },
+  {
+    "companyName": "Lauzière Marcel Dr",
+    "websiteUrl": null,
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-363-3333",
+    "rating": 4.4,
+    "reviewsCount": 13
+  },
+  {
+    "companyName": "Liarakos Peter Dr",
+    "websiteUrl": null,
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-745-3838",
+    "rating": 4.7,
+    "reviewsCount": 12
+  },
+  {
+    "companyName": "Boisvert Marc Dr",
+    "websiteUrl": "https://www.ratemds.com/doctor-ratings/3537340/Dr-Marc-Boisvert-Montreal-QC.html/",
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-253-2348",
+    "rating": 4.7,
+    "reviewsCount": 3
+  },
+  {
+    "companyName": "Clinique dentaire",
+    "websiteUrl": "https://www.santedentairemontreal.com/",
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-722-6811",
+    "rating": 5,
+    "reviewsCount": 9
+  },
+  {
+    "companyName": "Clinique Dentaire Place Viau",
+    "websiteUrl": "https://www.cliniquedentaireviau.com/",
+    "industry": "Cabinet dentaire",
+    "location": "Saint-Léonard",
+    "phone": "+1 514-727-4877",
+    "rating": 4.6,
+    "reviewsCount": 184
+  },
+  {
+    "companyName": "JemmaDentiste",
+    "websiteUrl": "https://reviews.birdeye.com/jemmadentiste-166901764749587",
+    "industry": "Dentiste",
+    "location": "Saint-Léonard",
+    "phone": "+1 514-900-2203",
+    "rating": 5,
+    "reviewsCount": 6
+  },
+  {
+    "companyName": "Centre Dentaire Saint-Pierre",
+    "websiteUrl": null,
+    "industry": "Dentiste",
+    "location": "Lachine",
+    "phone": "+1 514-363-6666",
+    "rating": 4.5,
+    "reviewsCount": 16
+  },
+  {
+    "companyName": "Centre Dentaire Dr.A.H. Bernstein",
+    "websiteUrl": "https://www.waze.com/live-map/directions/ca/qc/montreal/centre-dentaire-dr.a.h.-bernstein?to\\u003dplace.ChIJWyIsYjscyUwRX4FzkBKRhLI",
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "",
+    "rating": 5,
+    "reviewsCount": 1
+  },
+  {
+    "companyName": "Centre Clinico-Dentaire Dr. Anthony Iannella",
+    "websiteUrl": "https://reviews.birdeye.com/centre-clinico-dentaire-dr-anthony-iannella-166798886866769",
+    "industry": "Cabinet dentaire",
+    "location": "Saint-Léonard",
+    "phone": "+1 514-725-9226",
+    "rating": 5,
+    "reviewsCount": 12
+  },
+  {
+    "companyName": "Centre Clinico Dentaire",
+    "websiteUrl": "https://www.instagram.com/centreclinicodentaire/",
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-725-9226",
+    "rating": 5,
+    "reviewsCount": 4
+  },
+  {
+    "companyName": "Le Thi Minh Phuong",
+    "websiteUrl": null,
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-374-5382",
+    "rating": 4.3,
+    "reviewsCount": 9
+  },
+  {
+    "companyName": "Franklin Lorice Dr",
+    "websiteUrl": "https://reviews.birdeye.com/franklin-lorice-dr-166813990970328",
+    "industry": "Dentiste",
+    "location": "Saint-Léonard",
+    "phone": "+1 514-328-2811",
+    "rating": 4.5,
+    "reviewsCount": 2
+  },
+  {
+    "companyName": "Centre Dentaire Dr Dam Nguyen",
+    "websiteUrl": "https://sante.gouv.qc.ca/repertoire-ressources/ressource/?nofiche\\u003d45496",
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-721-4541",
+    "rating": 4.5,
+    "reviewsCount": 26
+  },
+  {
+    "companyName": "Dr. Nick Vincelli DDS, Dr. Vince Cristiano DDS",
+    "websiteUrl": "https://drnickvincelli.com/",
+    "industry": "Dentiste",
+    "location": "Saint-Léonard",
+    "phone": "+1 514-955-7685",
+    "rating": 5,
+    "reviewsCount": 18
+  },
+  {
+    "companyName": "Clinique Dentaire Dr. Roberto Egiziano",
+    "websiteUrl": "https://www.medicard.com/provider-profile.php?id\\u003d1392",
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-255-6837",
+    "rating": 5,
+    "reviewsCount": 5
+  },
+  {
+    "companyName": "Clinique Dentaire Belanger - Dr Samer Kano",
+    "websiteUrl": "https://clinique-dentaire-belanger-dr-samer-kano.wheree.com/",
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-722-8918",
+    "rating": 4.6,
+    "reviewsCount": 117
+  },
+  {
+    "companyName": "Chez tit gilles et bobby",
+    "websiteUrl": "https://www.instagram.com/salonchezbobbymtl/",
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "",
+    "rating": 4.6,
+    "reviewsCount": 10
+  },
+  {
+    "companyName": "Rizk Gilbert",
+    "websiteUrl": null,
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-725-6404",
+    "rating": 4.4,
+    "reviewsCount": 167
+  },
+  {
+    "companyName": "Pierre Arbour Dentiste",
+    "websiteUrl": null,
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-336-6339",
+    "rating": 5,
+    "reviewsCount": 3
+  },
+  {
+    "companyName": "Dentist",
+    "websiteUrl": "https://www.downtownmontrealdentists.com/",
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-721-4541",
+    "rating": 4.7,
+    "reviewsCount": 3
+  },
+  {
+    "companyName": "Dr Andrew Abi-Chahine D.M.D.",
+    "websiteUrl": "https://www.instagram.com/p/DVy3Ue1D1Oe/",
+    "industry": "Dentiste",
+    "location": "Saint-Laurent",
+    "phone": "+1 514-582-1205",
+    "rating": 5,
+    "reviewsCount": 15
+  },
+  {
+    "companyName": "Clinique Dentaire Familiale St-Léonard",
+    "websiteUrl": "https://centredentairestleonard.com/",
+    "industry": "Dentiste",
+    "location": "Saint-Léonard",
+    "phone": "+1 514-939-0200",
+    "rating": 4.6,
+    "reviewsCount": 27
+  },
+  {
+    "companyName": "Denturologiste Diem Nguyen, D.D.",
+    "websiteUrl": "https://denturodiemnguyen.com/",
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "",
+    "rating": 5,
+    "reviewsCount": 1
+  },
+  {
+    "companyName": "Andreea Gioana Dr",
+    "websiteUrl": null,
+    "industry": "Dentiste",
+    "location": "Montréal",
+    "phone": "+1 514-387-5064",
+    "rating": 4.7,
+    "reviewsCount": 22
+  }
+]

@@ -1,0 +1,76 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Prospect {
+  id              String   @id @default(cuid())
+  companyName     String
+  websiteUrl      String?
+  description     String?
+  industry        String?
+  location        String?
+  
+  // Scraped data
+  socialLinks     Json?    // Array of social media URLs
+  emails          Json?    // Array of contact emails
+  phones          Json?    // Array of phone numbers
+  
+  // Elite Analysis
+  fitScore        Int?
+  urgencyScore    Int?
+  webGapScore     Int?
+  seoGapScore     Int?
+  scoresEvidence  Json?    // { webGap, seoGap, urgency }
+  authorityStatement String?
+  frontEndOffer   Json?    // { title, description, valueProposition }
+  primaryAngle    String?
+  curiosityTrigger String?
+  objectionHandling Json?  // { mostLikelyObjection, deactivationScript }
+  
+  // Outreach
+  decisionMakerName  String?
+  decisionMakerTitle String?
+  directEmail        String?
+  linkedinUrl        String?
+  sequenceStep       Int      @default(0)
+  
+  // Tracking
+  clickCount         Int      @default(0)
+  lastClickedAt      DateTime?
+  
+  // Assets
+  pdfPath            String?
+  voicePath          String?
+  mirroringBrief     Json?    // { toneToAdopt, mirroringKeywords, competitorGaps }
+  
+  emailDraft      String?
+  emailReadAt     DateTime?
+  smsDraft        String?
+  repliedAt       DateTime?
+  dmDraft         String?
+  
+  status          String   @default("PENDING") // PENDING, SCRAPING, ANALYZING, READY, SENT, REPLIED, REJECTED, FAILED
+  riskFlags       Json?    // Array of risk flags
+  
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+model Job {
+  id              String   @id @default(cuid())
+  type            String   // SCRAPE, ANALYZE, SEND
+  status          String   @default("QUEUED")
+  data            Json?
+  result          Json?
+  error           String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
