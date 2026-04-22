@@ -29,6 +29,7 @@ import { PrismaService } from './prisma/prisma.service';
 import { AnalyticsService } from './ecosystem/analytics.service';
 import { ChatController } from './chat/chat.controller';
 import { ChatService } from './chat/chat.service';
+import { AutomationController } from './automation/automation.controller';
 
 @Module({
   imports: [
@@ -46,7 +47,7 @@ import { ChatService } from './chat/chat.service';
     }),
     ScheduleModule.forRoot(),
   ],
-  controllers: [AppController, ProspectController, LinkController, ChatController],
+  controllers: [AppController, ProspectController, LinkController, ChatController, AutomationController],
   providers: [
     AppService,
     ScraperService,

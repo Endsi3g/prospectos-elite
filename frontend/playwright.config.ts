@@ -9,9 +9,15 @@ export default defineConfig({
   workers: process.env.CI ? 1 : undefined,
   reporter: 'html',
   use: {
-    baseURL: process.env.BASE_URL || 'http://localhost:3000',
+    baseURL: process.env.BASE_URL || 'http://localhost:3001',
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',
+  },
+  webServer: {
+    command: 'npx next start -p 3001',
+    url: 'http://localhost:3001',
+    reuseExistingServer: true,
+    timeout: 60000,
   },
   projects: [
     {

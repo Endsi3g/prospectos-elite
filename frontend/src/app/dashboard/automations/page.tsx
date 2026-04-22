@@ -14,7 +14,7 @@ interface AutomationJob {
   schedule: string;
   status: 'active' | 'paused';
   lastRun: string;
-  icon: React.ElementType;
+  icon: React.ComponentType<{ className?: string }>;
 }
 
 const JOBS: AutomationJob[] = [

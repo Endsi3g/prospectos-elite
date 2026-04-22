@@ -1,15 +1,16 @@
 'use client';
 
 import React from 'react';
-import { 
-  LayoutDashboard, 
-  Users, 
-  MessageSquare, 
-  Settings, 
-  LogOut, 
-  ChevronRight,
+import {
+  LayoutDashboard,
+  Users,
+  MessageSquare,
+  Settings,
+  LogOut,
   ShieldCheck,
-  Zap
+  Zap,
+  ScrollText,
+  Bot
 } from "lucide-react";
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -22,7 +23,9 @@ const navItems = [
   { icon: Users, label: 'Prospects', href: '/dashboard/prospects' },
   { icon: MessageSquare, label: 'AI Chat', href: '/dashboard/chat' },
   { icon: Zap, label: 'Automations', href: '/dashboard/automations' },
+  { icon: Bot, label: 'Autopilot', href: '/dashboard/autopilot' },
   { icon: Settings, label: 'Settings', href: '/dashboard/settings' },
+  { icon: ScrollText, label: 'Changelog', href: '/dashboard/changelog' },
 ];
 
 export const AppSidebar = () => {

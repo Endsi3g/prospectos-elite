@@ -98,7 +98,7 @@ export default function SettingsPage() {
                 </div>
                 <div className="space-y-2">
                   <Label>Langue principale</Label>
-                  <Select value={general.language} onValueChange={(v) => setGeneral((p) => ({ ...p, language: v }))}>
+                  <Select value={general.language} onValueChange={(v) => setGeneral((p) => ({ ...p, language: v ?? p.language }))}>
                     <SelectTrigger><SelectValue /></SelectTrigger>
                     <SelectContent>
                       <SelectItem value="fr">Français (Québec)</SelectItem>

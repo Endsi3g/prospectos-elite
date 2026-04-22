@@ -16,6 +16,15 @@ import * as path from 'path';
 export class AutomationService implements OnModuleInit {
   private readonly watchFolder = path.join(process.cwd(), 'imports');
 
+  private jobStatus: Record<string, boolean> = {
+    'daily-sourcing': true,
+    'email-followup': true,
+    'sequence-job': true,
+    'ai-analysis': true,
+  };
+
+  private autopilotEnabled = true;
+
   constructor(
     private readonly importService: ImportService,
     private readonly prospectService: ProspectService,
@@ -27,6 +36,45 @@ export class AutomationService implements OnModuleInit {
     @InjectQueue('scraper') private readonly scraperQueue: Queue,
   ) {}
 
+  getStatus() {
+    return {
+      autopilot: this.autopilotEnabled,
+      jobs: Object.entries(this.jobStatus).map(([id, active]) => ({ id, active })),
+    };
+  }
+
+  toggleJob(jobId: string) {
+    if (!(jobId in this.jobStatus)) {
+      return { error: 'Unknown job' };
+    }
+    this.jobStatus[jobId] = !this.jobStatus[jobId];
+    return { id: jobId, active: this.jobStatus[jobId] };
+  }
+
+  setAutopilot(enabled: boolean) {
+    this.autopilotEnabled = enabled;
+    this.activityLog.log(
+      'AUTOPILOT',
+      enabled ? 'Pilote automatique ACTIVÉ — mode AGI complet' : 'Pilote automatique DÉSACTIVÉ — mode manuel',
+      enabled ? 'SUCCESS' : 'WARNING',
+    );
+    return { autopilot: this.autopilotEnabled };
+  }
+
+  async triggerNow(jobId: string) {
+    switch (jobId) {
+      case 'daily-sourcing':
+        await this.handleDailySourcing();
+        break;
+      case 'sequence-job':
+        await this.sequenceService.runSequenceStep();
+        break;
+      default:
+        return { error: 'Cannot trigger job manually' };
+    }
+    return { triggered: jobId };
+  }
+
   @Cron(CronExpression.EVERY_DAY_AT_MIDNIGHT)
   async handleDailySourcing() {
     console.log('AGI Autonomous: Starting daily sourcing hunt...');
@@ -37,6 +85,7 @@ export class AutomationService implements OnModuleInit {
       'Agences immobilières à Laval'
     ];
     
+    if (!this.jobStatus['daily-sourcing'] || !this.autopilotEnabled) return;
     const target = targets[Math.floor(Math.random() * targets.length)];
     await this.prospectService.sourceFromGoogle(target);
   }
@@ -53,12 +102,14 @@ export class AutomationService implements OnModuleInit {
 
   private startSequenceJob() {
     setInterval(async () => {
+      if (!this.jobStatus['sequence-job'] || !this.autopilotEnabled) return;
       await this.sequenceService.runSequenceStep();
-    }, 60000 * 60 * 12); // Every 12 hours
+    }, 60000 * 60 * 12);
   }
 
   private startEmailFollowUpLoop() {
     setInterval(async () => {
+      if (!this.jobStatus['email-followup'] || !this.autopilotEnabled) return;
       this.activityLog.log('GMAIL_CHECK', 'Verification des nouveaux emails...', 'INFO');
       const unread = await this.googleService.listRecentEmails();
       

@@ -592,7 +592,7 @@ function ScoreBox({ label, value, color }: { label: string; value?: number; colo
   );
 }
 
-function StatCard({ title, value, icon: Icon }: { title: string; value: string; icon: React.ElementType }) {
+function StatCard({ title, value, icon: Icon }: { title: string; value: string; icon: React.ComponentType<{ className?: string }> }) {
   return (
     <Card className="border-none shadow-xl shadow-black/5 bg-card/50 backdrop-blur-sm group hover:ring-1 hover:ring-primary/50 transition-all">
       <CardContent className="p-6 space-y-2">
